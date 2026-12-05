@@ -44,5 +44,27 @@ El objetivo principal de este proyecto es facilitar la creación de contraseñas
     - Genera la contraseña.
     
     - Muestra el resultado al usuario.
-    
-    
+
+**Otras herramientas utilizadas**
+
+También utilizamos funciones propias de Python:
+
+    - print(): muestra información en la consola.
+
+    - input(): permite recibir datos del usuario.
+
+    - int(): convierte la longitud ingresada en un número entero.
+
+    - lower(): convierte las respuestas del usuario a minúsculas.
+
+    - range(): permite repetir el proceso de generación de caracteres.
+
+    - while: permite validar los datos y repetir solicitudes.
+
+    - if / else: permite evaluar condiciones.
+
+    - try / except: permite controlar errores al ingresar la longitud.
+
+    - def: permite crear funciones para organizar el código.
+
+    - return: devuelve los resultados de las funciones.
