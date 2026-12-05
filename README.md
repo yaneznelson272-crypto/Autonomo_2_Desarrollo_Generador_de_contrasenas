@@ -1,4 +1,4 @@
-# Autonomo_2_Desarrollo_Generador_de_contrasenas
+# Autónomo_2_Desarrollo_Generador_de_contraseñas
 **Aprendizaje Autónomo 2:** desarrollo del programa escogido 
 
 **Descripción del proyecto:**
@@ -19,3 +19,18 @@ El objetivo principal de este proyecto es facilitar la creación de contraseñas
 
 **GitHub:** plataforma utilizada para almacenar y documentar el código fuente del proyecto.
 
+**Funcionalidades del programa**: 
+    - Solicitar al usuario la longitud de la contraseña.
+    - Validar que la longitud sea como mínimo de 8 caracteres.
+    - Permitir seleccionar los grupos de caracteres que se utilizarán.
+    - Generar una contraseña utilizando el módulo secrets.
+    - Mostrar la contraseña generada en la consola.
+
+**Funcionamiento del programa**: 
+    - Muestra el título de Generador de contraseñas.
+    - Solicita la longitud de la contraseña.
+    - Comprueba que la longitud ingresada sea válida.
+    - Permite seleccionar los grupos de caracteres.
+    - Genera la contraseña.
+    - Muestra el resultado al usuario.
+    
