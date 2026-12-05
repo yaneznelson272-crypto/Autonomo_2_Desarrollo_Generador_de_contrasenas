@@ -12,6 +12,10 @@ El objetivo principal de este proyecto es facilitar la creación de contraseñas
 **Programas utilizados:**
 
 **Python:** lenguaje de programación utilizado para desarrollar el proyecto.
+
 **Módulo secrets:** permite seleccionar caracteres mediante funciones diseñadas para usos relacionados con la seguridad.
+
 **Módulo string:** proporciona conjuntos de caracteres como letras, números y símbolos.
+
 **GitHub:** plataforma utilizada para almacenar y documentar el código fuente del proyecto.
+
