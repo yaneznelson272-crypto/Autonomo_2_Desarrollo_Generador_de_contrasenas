@@ -21,9 +21,7 @@ El objetivo principal de este proyecto es facilitar la creación de contraseñas
 
 **Funcionalidades del programa**: 
 
-    - Solicitar al usuario la longitud de la contraseña.
-    
-    - Validar que la longitud sea como mínimo de 8 caracteres.
+    - Solicitar al usuario la longitud de la contraseña, esta deberá tener un rango entre mínimo de 8 a 64 caracteres como máximo.
     
     - Permitir seleccionar los grupos de caracteres que se utilizarán.
     
