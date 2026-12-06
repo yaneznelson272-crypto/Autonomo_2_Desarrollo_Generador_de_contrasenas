@@ -27,7 +27,7 @@ def solicitar_longitud():
             print("Error: debe ingresar un número entero.")
 
 
-# 3. SELECCIONAR LOS CARACTERES
+# 3. SELECCIONAR LOS CARACTERES QUE TENDRÁ LA CONTRASEÑA
 
 def seleccionar_caracteres():
 
