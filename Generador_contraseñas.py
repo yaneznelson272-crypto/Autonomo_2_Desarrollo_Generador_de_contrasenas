@@ -28,67 +28,36 @@ def solicitar_longitud():
 
 # 3. SELECCIONAR LOS CARACTERES QUE TENDRÁ LA CONTRASEÑA
 
+def seleccionar_confirmacion_caracteres(mensaje):
+    while True:
+        respuesta = input(mensaje).lower().strip()
+
+        if respuesta == "s" or respuesta == "n":
+            return respuesta
+
+        print ("Respuesta no válida. Ingrese S o N para seleccionar al menos un caracter")
+
+# 4. SELECCIONAR LOS TIPOS DE CARACTERES QUE QUIERE EN SU CONTRASEÑA
+
 def seleccionar_caracteres():
-
-    caracteres = ""
-
-    print("\nSeleccione los tipos de caracteres:")
-
-    mayusculas = input("¿Incluir mayúsculas? (s/n): ").lower()
-    minusculas = input("¿Incluir minúsculas? (s/n): ").lower()
-    numeros = input("¿Incluir números? (s/n): ").lower()
-    simbolos = input("¿Incluir símbolos? (s/n): ").lower()
-
-    if mayusculas == "s":
-        caracteres += string.ascii_uppercase
-
-    if minusculas == "s":
-        caracteres += string.ascii_lowercase
-
-    if numeros == "s":
-        caracteres += string.digits
-
-    if simbolos == "s":
-        caracteres += string.punctuation
-
-    return caracteres
-
-
-# 4. GENERAR LA CONTRASEÑA
-
-def generar_contrasena(longitud, caracteres):
-
-    contrasena = ""
-
-    for i in range(longitud):
-        contrasena += secrets.choice(caracteres)
-
-    return contrasena
-
-
-# 5. PROGRAMA PRINCIPAL
-
-def main():
-
-    mostrar_titulo()
-
-    longitud = solicitar_longitud()
-
-    caracteres = seleccionar_caracteres()
-
-    while caracteres == "":
-        print("\nDebe seleccionar al menos un tipo de caracter.")
-        caracteres = seleccionar_caracteres()
-
-    contrasena = generar_contrasena(longitud, caracteres)
-
-    print("\n------------------------------")
-    print(" SU CONTRASEÑA GENERADA ES:")
-    print("------------------------------")
-    print(contrasena)
-
-
-# 6. INICIAR EL PROGRAMA
-
-if __name__ == "__main__":
-    main()
+    # TUPLA: almacena los nombres de los tipos de caracteres
+    opciones = (
+        "Minúsculas",
+        "Mayúsculas",
+        "Números",
+        "símbolos"
+    )
+    # TUPLA: almacena las preguntas para el usuario
+    preguntas = (
+        "¿Incluir mayúsculas? (s/n): ",
+        "¿Incluir minúsculas? (s/n): ",
+        "¿Incluir números? (s/n): ",
+        "¿Incluir símbolos? (s/n): "
+    )
+    #DICCIONARIO: relaciona cada tipo con sus caracteres
+    caracteres_disponibles = {
+        "mayusculas": string.ascii_uppercase,
+        "minusculas": string.ascii_lowercase,
+        "numeros": string.digits,
+        "simbolos": string.punctuation
+    }
