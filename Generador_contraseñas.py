@@ -45,7 +45,7 @@ def seleccionar_caracteres():
         "Minúsculas",
         "Mayúsculas",
         "Números",
-        "símbolos"
+        "Símbolos"
     )
     # TUPLA: almacena las preguntas para el usuario
     preguntas = (
@@ -56,10 +56,10 @@ def seleccionar_caracteres():
     )
     #DICCIONARIO: relaciona cada tipo con sus caracteres
     caracteres_disponibles = {
-        "mayusculas": string.ascii_uppercase,
-        "minusculas": string.ascii_lowercase,
-        "numeros": string.digits,
-        "simbolos": string.punctuation
+        "Mayúsculas": string.ascii_uppercase,
+        "Minúsculas": string.ascii_lowercase,
+        "Números": string.digits,
+        "Símbolos": string.punctuation
     }
     #LISTA: alamacena a los grupos selecionados
     grupo = []
