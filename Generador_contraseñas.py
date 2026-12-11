@@ -61,3 +61,72 @@ def seleccionar_caracteres():
         "numeros": string.digits,
         "simbolos": string.punctuation
     }
+    #LISTA: alamacena a los grupos selecionados
+    grupo = []
+
+    print ("\nSeleccione los tipos de caracteres: ")
+
+    for i in range(len(opciones)):
+
+        tipo = opciones[i]
+        pregunta = preguntas[i]
+
+        respuesta = seleccionar_confirmacion_caracteres(pregunta)
+
+        if respuesta == "s":
+            grupo.append(caracteres_disponibles[tipo])
+
+
+    #Comprobar que al menos se haya selecionado al menos un grupo de caracteres
+
+    while len(grupo) == 0:
+        print ("\nDebe seleccionar al menos un tipo de caracter.")
+        for i in range(len(opciones)):
+            respuesta = seleccionar_confirmacion_caracteres(preguntas[i])
+
+            if respuesta == "s":
+                grupo.append(caracteres_disponibles[opciones[i]])
+
+    return grupo
+
+# GENERAR LA CONTRASEÑA
+
+def generar_contrasena(longitud, grupos):
+
+    if len(grupos) == 0:
+        raise ValueError("Debe seleccionar al menos un grupo.")
+
+    # LISTA: almacena los caracteres de la contraseña
+    contrasena = []
+
+    # INDEX: recorrer los grupos seleccionados
+    for i in range(len(grupos)):
+
+        caracter = secrets.choice(grupos[i])
+        contrasena.append(caracter)
+
+    # Unir todos los caracteres disponibles
+    todos_caracteres = "".join(grupos)
+
+    # Completar la longitud solicitada
+    while len(contrasena) < longitud:
+
+        caracter = secrets.choice(todos_caracteres)
+        contrasena.append(caracter)
+
+    # Mezclar los caracteres de la contraseña
+    secrets.SystemRandom().shuffle(contrasena)
+
+    # Convertir la lista en una cadena de texto
+    return "".join(contrasena)
+
+
+# 6. MOSTRAR EL RESULTADO
+
+def mostrar_resultado(contrasena):
+
+    print("\n------------------------------")
+    print("  SU CONTRASEÑA GENERADA ES:")
+    print("------------------------------")
+    print(contrasena)
+    print("------------------------------")
