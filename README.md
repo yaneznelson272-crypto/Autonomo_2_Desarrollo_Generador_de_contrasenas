@@ -75,9 +75,9 @@ También utilizamos funciones y estructuras propias de Python:
   
     - **strip():** elimina espacios al inicio y al final de las respuestas.
   
-    - **range():** permite recorrer las posiciones de las tuplas y listas.
+    - **range():** permite generar una secuencia de números para recorrer las posiciones de las tuplas y listas.
   
-    - **len():** permite conocer la cantidad de elementos de una lista.
+    - **len():** permite conocer la cantidad de elementos de una lista, tupla u otra colección.
   
     - **while:** permite validar los datos y repetir solicitudes.
   
